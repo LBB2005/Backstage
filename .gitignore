@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.build/
+Backstage.app/
+dist/
+build/
+.DS_Store
+.vscode/
+.idea/
+# Notes about one person's own Mac.
+research_notes/
+reports/
