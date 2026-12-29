@@ -63,3 +63,7 @@ Backstage never connects to the internet. It doesn't record what you type, windo
 ## Working on it
 
 `swift test` runs the tests without showing anything on screen. [CLAUDE.md](CLAUDE.md) explains how the code is laid out and what was learned along the way.
+
+## License
+
+[MIT](LICENSE)
